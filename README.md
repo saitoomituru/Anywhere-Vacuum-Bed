@@ -21,6 +21,16 @@ https://youtube.com/shorts/qQuK8cIHQdQ?si=-0dno3jXxC5wWSed
 
 ---
 
+## 研究目的と当事者参加
+
+特撮や成人向け作品を含む制作現場で、身体と生命を賛美する表現を支える基礎技術を研究します。市販のジョークグッズで設計や試験条件が開示されないと、品質を確かめたり、制作現場に合わせて改良したりすることが難しくなります。医療や防衛で培われた計測・検証の知見も参照しながら、表現者が検証に参加できるオープンハードウェアを育てます。
+
+技術者とアーティストは公開設計と試験記録を読み、安全性がどの条件まで確認できたか、何が未確認かを共同で探究します。開発者の齋藤みつるも、アーティストであり使用当事者として、自分の意思で検証に参加する方針です。参加や中止は当事者本人が決めます。観察・失敗・疑問は[Issue](https://github.com/saitoomituru/Anywhere-Vacuum-Bed/issues)へ、設計や文書の改善は[Pull Request](https://github.com/saitoomituru/Anywhere-Vacuum-Bed/pulls)へ共有できます。
+
+研究の目的は基礎技術と芸術制作です。商用製品化や軍事・医療用途への展開では、それぞれの提供主体が該当する専門資格、規格、認可要件に沿って安全性と適合性を独自に検証し、必要な手続きを行います。
+
+現段階は研究用の試作で、人体使用に関する安全範囲は未確立です。支援は計測、試作、検証結果の記録と公開に充てます。[ZeroRoomLabの研究と支援](https://github.com/saitoomituru/ZeroRoomLab-manifest/blob/main/FUNDING.md#次元主権の研究を支える)
+
 ## 特徴
 
 - 掃除機・ブロワ対応（真空ポンプ不要）
@@ -295,22 +305,13 @@ All underside rib and groove widths stay at or below 5 mm. On typical FDM printe
 
 ## ライセンス
 
-本プロジェクトは **CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P)**
-の下で公開されています。
+Copyright (C) 2025 齋藤みつる
 
-**License**
+この設計資料は [CERN Open Hardware Licence Version 2 – Permissive (`CERN-OHL-P-2.0`)](LICENSE) の下で公開しています。
 
-Released under the **CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P)**.
+ライセンスの条件に従って商用利用、改変、再配布、製品の製造・配布ができます。派生設計の公開義務はなく、配布時は該当する通知を保持または提供します。無保証と責任制限は、適用法が許す最大限の範囲でライセンス第5条に従います。
 
-- 商用利用可
-- 改変可
-- 再配布可
-- 派生物の公開義務なし
-
-⚠ **本設計の使用により生じた事故・損害について、作者は一切の責任を負いません。**
-
-ライセンス全文：  
-https://ohwr.org/cern_ohl_p_v2.txt
+Released under [CERN-OHL-P-2.0](LICENSE). See Sections 3 and 4 for distribution and notice requirements and Section 5 for warranty and liability terms.
 
 ---
 
@@ -329,8 +330,7 @@ https://ohwr.org/cern_ohl_p_v2.txt
 **Anywhere Vacuum Bed**  
 An open-source vacuum fixture using a vacuum cleaner and plastic bags.
 
-Released under **CERN-OHL-P v2**.  
-Use at your own risk, for any object or body.
+An experimental open hardware project for foundational research and artistic production. We publish design revisions and test findings for review. Safe operating limits for human use have yet to be established.
 
 ---
 
